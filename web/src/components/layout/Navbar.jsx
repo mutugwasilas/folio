@@ -1,17 +1,16 @@
 import React from 'react'
-import Image from 'next/image'
 
 const Navbar = () => {
     return (
-        <nav className="fixed top-0 left-0 w-full z-50 px-5 py-4 flex justify-between items-center bg-white/80 backdrop-blur-md">
-            <div className="text-xl font-bold font-ovo">Folio</div>
-            <ul className="hidden md:flex gap-8 items-center font-outfit">
-                <li><a href="/" className="hover:text-amber-600 transition">Home</a></li>
-                <li><a href="/about" className="hover:text-amber-600 transition">About</a></li>
-                <li><a href="/projects" className="hover:text-amber-600 transition">Projects</a></li>
-                <li><a href="/contact" className="hover:text-amber-600 transition">Contact</a></li>
+        <nav className="sticky top-0 z-50 bg-bg border-b border-border flex items-center justify-between px-[5%] py-5">
+            <span className="font-mono text-[0.95rem] text-gold tracking-tight">alex.mercer()</span>
+
+            <ul className="flex gap-6 md:gap-10 items-center list-none">
+                <li><a href="#about" className="font-mono text-[0.85rem] text-muted tracking-tight hover:text-text transition-colors">About</a></li>
+                <li><a href="#skills" className="font-mono text-[0.85rem] text-muted tracking-tight hover:text-text transition-colors">Skills</a></li>
+                <li><a href="#work" className="font-mono text-[0.85rem] text-muted tracking-tight hover:text-text transition-colors">Work</a></li>
+                <li><a href="#contact" className="font-mono text-[0.85rem] text-muted tracking-tight hover:text-text transition-colors">Contact</a></li>
             </ul>
-            <a href="/contact" className="px-6 py-2 border border-black rounded-full font-outfit hover:bg-black hover:text-white transition">Contact Me</a>
         </nav>
     )
 }

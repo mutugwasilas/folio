@@ -1,7 +1,51 @@
 @import "tailwindcss";
 
+@theme {
+  --color-bg: #0d0d0d;
+  --color-surface: #161616;
+  --color-border: #2a2a2a;
+  --color-gold: #e8b84b;
+  --color-text: #e8e4dd;
+  --color-muted: #888;
+  --color-dim: #444;
 
-*{
-  font-family: Outfit;
+  --font-sans: var(--font-sans), sans-serif;
+  --font-mono: var(--font-mono), monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text font-sans selection:bg-gold selection:text-bg;
+    line-height: 1.7;
+  }
+}
+
+@layer components {
+  .section-label {
+    @apply font-mono text-[0.72rem] tracking-[0.2em] uppercase text-gold mb-4 block;
+  }
   
+  .section-title {
+    @apply text-3xl md:text-5xl font-semibold text-text leading-[1.15] mb-6;
+  }
+
+  .btn {
+    @apply font-mono text-[0.8rem] tracking-[0.1em] uppercase px-7 py-3 border border-gold text-bg bg-gold transition-colors inline-block cursor-pointer;
+  }
+  
+  .btn:hover {
+    @apply bg-transparent text-gold;
+  }
+
+  .btn-outline {
+    @apply bg-transparent text-muted border-border;
+  }
+  
+  .btn-outline:hover {
+    @apply text-text border-dim;
+  }
+}
+
+.status-dot {
+  @apply w-2 h-2 rounded-full bg-[#4caf7d] shrink-0;
 }
